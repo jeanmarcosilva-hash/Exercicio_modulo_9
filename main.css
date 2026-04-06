@@ -1,0 +1,12 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+background-color: rgb(175, 175, 175);
+padding: 36px 0;
+display: flex;
+justify-content: center;
+}
