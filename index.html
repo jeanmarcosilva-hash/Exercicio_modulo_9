@@ -2,23 +2,24 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Organizador de tarefas</title>
+    <link rel="stylesheet" href="main.css">
 </head>
-<link rel="stylesheet" href="/main.css">
 <body>
-    <form class="Organizado">
-        <header>
-        <h1>Organizado de tarefas</h1>
-                <input type="text"  required placeholder="Digite sua Tarefa">
-                <button type="submit">Cadastras</button>
-         </header>
-        <ul>
-            <li>
-            </li>
-        </ul>
-    </form>
-    
-</body>
 
+<div class="container">
+    <h1>📝 Minhas Tarefas</h1>
+
+    <form class="Organizado">
+        <input type="text" id="tarefa" placeholder="Digite uma tarefa..." required>
+        <button type="submit">+</button>
+    </form>
+
+    <ul id="lista"></ul>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="main.js"></script>
+
+</body>
 </html>
